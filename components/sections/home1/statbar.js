@@ -15,20 +15,20 @@ export default function Section9() {
                         <div className="col-lg-8 mb-30">
                             <div className="box-numbers">
                                 <div className="item-number">
-                                    <h3 className="heading-2"><CounterUp count={469} />k</h3>
-                                    <p className="text-xl neutral-700">Social followers</p>
+                                    <h3 className="heading-2"><CounterUp count={50} />+</h3>
+                                    <p className="text-xl neutral-700">Businesses <br/> Helped</p>
                                 </div>
                                 <div className="item-number">
-                                    <h3 className="heading-2"><CounterUp count={25} />k+</h3>
-                                    <p className="text-xl neutral-700">Happy Clients</p>
+                                    <h3 className="heading-2"><CounterUp count={5} />+</h3>
+                                    <p className="text-xl neutral-700">Countries <br/> Served</p>
                                 </div>
                                 <div className="item-number">
-                                    <h3 className="heading-2"><CounterUp count={756} />+</h3>
-                                    <p className="text-xl neutral-700">Projects Done</p>
+                                    <h3 className="heading-2">100%</h3>
+                                    <p className="text-xl neutral-700">Outcome <br/> Driven</p>
                                 </div>
                                 <div className="item-number">
-                                    <h3 className="heading-2"><CounterUp count={100} />+</h3>
-                                    <p className="text-xl neutral-700">Global branches</p>
+                                    <h3 className="heading-2">&infin;</h3>
+                                    <p className="text-xl neutral-700">Client<br/> Satisfaction </p>
                                 </div>
                             </div>
                         </div >

@@ -30,14 +30,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>How do I purchase an item?
+                                            </svg>What services does Nexera provide?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">If you’re after only one item, simply choose the ‘Buy Now’ option
-                                            on the item page. This will take you directly to Checkout. Once the purchase is
-                                            successfully processed, you will receive a confirmation email with the details
-                                            of your order.</p>
+                                        <p className="text-md">We provide a complete suite of services including branding, creative design, web and app development, AI-powered automation, and digital marketing. Each service is designed to work together as one package so your business can grow without gaps.</p>
                                     </div>
                                 </div>
                             </div>
@@ -56,13 +53,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>Can I cancel my subscription?
+                                            </svg>Who are your services designed for?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">To cancel your subscription, you can usually visit your account
-                                            settings or contact our customer support team for assistance. Please note that
-                                            cancellation policies, such as refund eligibility or any applicable fees.</p>
+                                        <p className="text-md">Our solutions are built for e-commerce businesses, startups, personal brands, and growing companies. Whether you are just starting or scaling globally, we adapt strategies to your unique needs and industry.</p>
                                     </div>
                                 </div>
                             </div>
@@ -81,14 +76,12 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>What are Favorites?
+                                            </svg>How do you deliver real results?
+
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">Favorites are a feature that allows you to save and bookmark
-                                            specific items or content that you find interesting or want to revisit later. By
-                                            marking an item as a favorite, you can easily access it in the future without
-                                            having to search for it again.</p>
+                                        <p className="text-md">We combine CRO audits, targeted ads, landing pages, and automations to remove bottlenecks and improve conversions. Every step we take is focused on measurable growth, ensuring that you see clear business outcomes.</p>
                                     </div>
                                 </div>
                             </div>
@@ -107,13 +100,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>How can I manage my Account?
+                                            </svg>Can you handle complete projects?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">To manage your account, you can usually access an account
-                                            management section on our website or platform. Here, you can update your
-                                            personal information, such as name, email address, or password.</p>
+                                        <p className="text-md">Yes, we take full responsibility from research and design to campaigns and reporting. Our team manages every stage of the project so you don’t have to juggle multiple vendors or worry about missed details.</p>
                                     </div>
                                 </div>
                             </div>
@@ -132,14 +123,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>Is my credit card information secure?
+                                            </svg>Do you create custom automations?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">We employ industry-standard security measures to protect your
-                                            sensitive data during the payment process. These security measures may include
-                                            encryption technologies, secure socket layer (SSL) protocols, and compliance
-                                            with Payment Card Industry Data Security Standards (PCI DSS).</p>
+                                        <p className="text-md">We design automations tailored to each business, from retargeting flows to loyalty programs and churn prevention. With AI-driven tools, your systems continue to optimize performance and reduce wasted time and effort.</p>
                                     </div>
                                 </div>
                             </div>
@@ -158,14 +146,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>How do refunds work?
+                                            </svg>How do you track performance?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">Refund policies may vary depending on the specific terms and
-                                            conditions of your purchase. Generally, if you are eligible for a refund, you
-                                            can request it by contacting our customer support team or following the refund
-                                            process outlined in our refund policy.</p>
+                                        <p className="text-md">We provide detailed reports and dashboards that show growth in conversions, sales, and ROI. Each report is easy to understand, giving you clarity on what’s working, where to improve, and how results are scaling.</p>
                                     </div>
                                 </div>
                             </div>
@@ -184,13 +169,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>Can I Get A Refund?
+                                            </svg>Do you work with global clients?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">Refunds are typically issued based on certain criteria, such as
-                                            the type of product or service, the reason for the refund request, and any
-                                            applicable refund deadlines.</p>
+                                        <p className="text-md">Yes, Nexera works with clients across multiple countries including the UK, Canada, and Dubai. We understand international markets and build strategies that adapt to different regions, audiences, and business goals.</p>
                                     </div>
                                 </div>
                             </div>
@@ -209,14 +192,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>What is Item Support?
+                                            </svg>What makes Nexera different?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">Item support refers to the assistance or help provided to
-                                            customers after purchasing a product or service. It may include technical
-                                            support, troubleshooting guidance, bug fixes, or answering specific questions
-                                            related to the purchased item.</p>
+                                        <p className="text-md">like agencies that only deliver services, we focus entirely on outcomes. If promised results don’t appear, we continue working at no extra cost — giving you confidence that we are as invested in success as you.</p>
                                     </div>
                                 </div>
                             </div>
@@ -235,14 +215,11 @@ export default function Section6() {
                                                         <rect width={18} height={18} fill="white" />
                                                     </clipPath>
                                                 </defs>
-                                            </svg>Where Is My Purchase Code?
+                                            </svg>How do you ensure client success?
                                         </h6>
                                     </div>
                                     <div className="item-info">
-                                        <p className="text-md">The purchase code is typically provided to you upon completing
-                                            the purchase of a product or service. It serves as a unique identifier that
-                                            enables you to access certain features, updates, or support related to your
-                                            purchase.</p>
+                                        <p className="text-md">We partner closely with each client, offering regular consultations, updates, and strategy reviews. By combining design, development, automation, and marketing, we make sure your growth plan is seamless and future-ready..</p>
                                     </div>
                                 </div>
                             </div>

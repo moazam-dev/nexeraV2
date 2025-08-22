@@ -1,4 +1,3 @@
-
 'use client'
 import Link from 'next/link'
 import { useState } from 'react'
@@ -9,7 +8,7 @@ export default function Section9() {
     return (
         <>
 
-            <section className="section-box box-pricing-2">
+            <section className="section-box box-pricing-2 ">
                 <div className="box-pricing-2-inner">
                     <div className="container">
                         <div className="text-center">
@@ -30,15 +29,16 @@ export default function Section9() {
                                         </div>
                                         <div className="card-price">
                                             <div className={`for-month ${isToggled ? "" : "display-month"}`}>
-                                                <h1 className="heading-1">$99</h1><span className="text-20-medium color-grey">monthly</span>
+                                                <h1 className="heading-1">$299</h1><span className="text-20-medium color-grey">/ month</span>
                                             </div>
                                             <div className={`for-year ${isToggled ? "display-year" : ""}`}>
-                                                <h1 className="heading-1">$1,188</h1><span className="text-20-medium color-grey">yearly</span>
+                                                <h1 className="heading-1">$3,588</h1><span className="text-20-medium color-grey">/ year</span>
                                             </div>
                                         </div>
-                                        <div className="card-lists"><strong className="text-18-bold">What’s included</strong>
+                                        <div className="card-lists"><strong className="text-18-bold">What’s included:</strong>
                                             <ul className="list-feature">
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -49,9 +49,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 5,000 Monthly Word Limit
+                                                    </svg> Complete site audit
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -62,9 +63,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50+ Languages
+                                                    </svg> Retargeting ads setup
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -75,9 +77,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> Advance Editor Tool
+                                                    </svg> Email cart recovery
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -88,14 +91,41 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50 Accounts
+                                                    </svg> Basic SMS reminders
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> One landing page
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> Monthly growth report
                                                 </li>
                                             </ul>
                                         </div>
                                         <div className="card-button"><Link className="btn btn-get-started" href="#">Get started
-                                            <svg width={23} height={8} viewBox="0 0 23 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                <path d="M22.5 3.99934L18.9791 0.478516V3.30642H0.5V4.69236H18.9791V7.52031L22.5 3.99934Z" fill="true" />
-                                            </svg></Link></div>
+                                            {/* ...existing SVG... */}
+                                        </Link></div>
                                     </div>
                                 </div>
                                 <div className="col-lg-4 col-md-6">
@@ -105,15 +135,16 @@ export default function Section9() {
                                         </div>
                                         <div className="card-price">
                                             <div className={`for-month ${isToggled ? "" : "display-month"}`}>
-                                                <h1 className="heading-1">$199</h1><span className="text-20-medium color-grey">monthly</span>
+                                                <h1 className="heading-1">$599</h1><span className="text-20-medium color-grey">/ month</span>
                                             </div>
                                             <div className={`for-year ${isToggled ? "display-year" : ""}`}>
-                                                <h1 className="heading-1">$2,388</h1><span className="text-20-medium color-grey">yearly</span>
+                                                <h1 className="heading-1">$7,188</h1><span className="text-20-medium color-grey">/ year</span>
                                             </div>
                                         </div>
-                                        <div className="card-lists"><strong className="text-18-bold">What’s included</strong>
+                                        <div className="card-lists"><strong className="text-18-bold">What’s included:</strong>
                                             <ul className="list-feature">
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -124,9 +155,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 5,000 Monthly Word Limit
+                                                    </svg> Storewide CRO audit
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -137,9 +169,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50+ Languages
+                                                    </svg> Multi-channel retargeting
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -150,9 +183,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> Advance Editor Tool
+                                                    </svg> Email upsell campaigns
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -163,14 +197,41 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50 Accounts
+                                                    </svg> SMS retention flows
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> One campaign page
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> Analytics dashboard
                                                 </li>
                                             </ul>
                                         </div>
                                         <div className="card-button"><Link className="btn btn-get-started" href="#">Get started
-                                            <svg width={23} height={8} viewBox="0 0 23 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                <path d="M22.5 3.99934L18.9791 0.478516V3.30642H0.5V4.69236H18.9791V7.52031L22.5 3.99934Z" fill="true" />
-                                            </svg></Link></div>
+                                            {/* ...existing SVG... */}
+                                        </Link></div>
                                     </div>
                                 </div>
                                 <div className="col-lg-4 col-md-6">
@@ -180,15 +241,16 @@ export default function Section9() {
                                         </div>
                                         <div className="card-price">
                                             <div className={`for-month ${isToggled ? "" : "display-month"}`}>
-                                                <h1 className="heading-1">$399</h1><span className="text-20-medium color-grey">monthly</span>
+                                                <h1 className="heading-1">$899</h1><span className="text-20-medium color-grey">/ month</span>
                                             </div>
                                             <div className={`for-year ${isToggled ? "display-year" : ""}`}>
-                                                <h1 className="heading-1">$4,788</h1><span className="text-20-medium color-grey">yearly</span>
+                                                <h1 className="heading-1">$10,788</h1><span className="text-20-medium color-grey">/ year</span>
                                             </div>
                                         </div>
-                                        <div className="card-lists"><strong className="text-18-bold">What’s included</strong>
+                                        <div className="card-lists"><strong className="text-18-bold">What’s included:</strong>
                                             <ul className="list-feature">
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -199,9 +261,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 5,000 Monthly Word Limit
+                                                    </svg> Full funnel audit
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -212,9 +275,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50+ Languages
+                                                    </svg> Multi-platform retargeting
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -225,9 +289,10 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> Advance Editor Tool
+                                                    </svg> Advanced email flows
                                                 </li>
                                                 <li>
+                                                    {/* greenish tick icon */}
                                                     <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
                                                         <g clipPath="url(#clip0_51_57)">
                                                             <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
@@ -238,14 +303,41 @@ export default function Section9() {
                                                                 <rect width={26} height={26} fill="white" />
                                                             </clipPath>
                                                         </defs>
-                                                    </svg> 50 Accounts
+                                                    </svg> Custom automations
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> Unlimited campaign pages
+                                                </li>
+                                                <li>
+                                                    {/* greenish tick icon */}
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width={26} height={26} viewBox="0 0 26 26" fill="none">
+                                                        <g clipPath="url(#clip0_51_57)">
+                                                            <path d="M13 26C20.1799 26 26 20.1799 26 13C26 5.8201 20.1799 0 13 0C5.8201 0 0 5.8201 0 13C0 20.1799 5.8201 26 13 26Z" fill="#C5FF55" />
+                                                            <path d="M7.11719 13.8396L10.479 17.2014L18.8835 8.79688" stroke="#191919" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+                                                        </g>
+                                                        <defs>
+                                                            <clipPath id="clip0_51_57">
+                                                                <rect width={26} height={26} fill="white" />
+                                                            </clipPath>
+                                                        </defs>
+                                                    </svg> Weekly reports
                                                 </li>
                                             </ul>
                                         </div>
                                         <div className="card-button"><Link className="btn btn-get-started" href="#">Get started
-                                            <svg width={23} height={8} viewBox="0 0 23 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                <path d="M22.5 3.99934L18.9791 0.478516V3.30642H0.5V4.69236H18.9791V7.52031L22.5 3.99934Z" fill="true" />
-                                            </svg></Link></div>
+                                            {/* ...existing SVG... */}
+                                        </Link></div>
                                     </div>
                                 </div>
                             </div>
@@ -267,13 +359,11 @@ export default function Section9() {
                                                             <rect width={18} height={18} fill="white" />
                                                         </clipPath>
                                                     </defs>
-                                                </svg>How do I purchase an item?
+                                                </svg>What’s the difference between all packages?
                                             </h6>
                                         </div>
                                         <div className="item-info">
-                                            <p className="text-md">With it profitable sure wrong continued in the queen's
-                                                perhaps and simple fat denied adding worthy little use as some he so high
-                                                down am week conduct esteems by cottage to pasture.</p>
+                                            <p className="text-md">Each package is designed to suit different needs. The basic tier offers essential features, the standard tier adds advanced support, and the premium tier includes full customization with ongoing assistance. All ensure value but differ in depth and flexibility.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -293,13 +383,11 @@ export default function Section9() {
                                                             <rect width={18} height={18} fill="white" />
                                                         </clipPath>
                                                     </defs>
-                                                </svg>Does Nivia share my information with others?
+                                                </svg>Can I upgrade my package later on?
                                             </h6>
                                         </div>
                                         <div className="item-info">
-                                            <p className="text-md"> Comfort reached gay perhaps chamber his six detract besides
-                                                add. Moonlight newspaper. the queen's perhaps and simple fat denied adding
-                                                worthy little use as some he so high</p>
+                                            <p className="text-md">Yes, you can easily upgrade at any time. Whether you start with the basic plan or the standard, you can move to a higher package as your requirements grow without losing your existing progress or benefits.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -319,13 +407,11 @@ export default function Section9() {
                                                             <rect width={18} height={18} fill="white" />
                                                         </clipPath>
                                                     </defs>
-                                                </svg>How do I arrange a replacement item?
+                                                </svg>Do all packages include customer support?
                                             </h6>
                                         </div>
                                         <div className="item-info">
-                                            <p className="text-md">With it profitable sure wrong continued in the queen's
-                                                perhaps and simple fat denied adding worthy little use as some he so high
-                                                down am week conduct esteems by cottage to pasture.</p>
+                                            <p className="text-md">Every package comes with dedicated support. The basic plan covers standard assistance, the standard plan adds priority response, while the premium plan provides 24/7 direct expert help for any issue or question.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -345,13 +431,11 @@ export default function Section9() {
                                                             <rect width={18} height={18} fill="white" />
                                                         </clipPath>
                                                     </defs>
-                                                </svg>What kind of financial advice do you give?
+                                                </svg>Which package is best for me?
                                             </h6>
                                         </div>
                                         <div className="item-info">
-                                            <p className="text-md"> Comfort reached gay perhaps chamber his six detract besides
-                                                add. Moonlight newspaper. the queen's perhaps and simple fat denied adding
-                                                worthy little use as some he so high</p>
+                                            <p className="text-md"> It depends on your goals. If you’re starting small, the basic plan is perfect. For growing businesses, the standard plan balances cost and features. For maximum flexibility, the premium plan delivers complete coverage and advanced solutions.</p>
                                         </div>
                                     </div>
                                 </div>

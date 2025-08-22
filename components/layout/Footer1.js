@@ -6,7 +6,7 @@ export default function Footer1() {
             <footer className="footer footer-style-3 footer-style-5">
                 <div className="container">
                     <div className="row">
-                        <div className="col-md-6 col-sm-12 mb-30"><Link href="/"><img alt="Nivia" src="/assets/imgs/template/logo.svg" /></Link>
+                        <div className="col-md-6 col-sm-12 mb-30"><Link href="/"><img alt="Nexera" src="/assets/imgs/page/nav/logo.png" className="footer-logo" /></Link>
                             <div className="mt-20 mb-20">
                                 <p className="text-md neutral-600 mb-10">4517 Washington Ave. Manchester, Kentucky 39495</p>
                                 <p className="text-md neutral-600">Hours: 8:00 - 17:00, Mon - Sat </p>
@@ -19,7 +19,7 @@ export default function Footer1() {
                                     <ul className="menu-footer">
                                         <li><Link href="#">Company</Link></li>
                                         <li><Link href="#">Careers</Link></li>
-                                        <li><Link href="#">Press media</Link></li>
+                                        <li><Link href="#">Our Team</Link></li>
                                         <li><Link href="#">History</Link></li>
                                         <li><Link href="#">Sitemap</Link></li>
                                         <li><Link href="#">Privacy Policy</Link></li>
@@ -28,17 +28,17 @@ export default function Footer1() {
                                 <div className="col-lg-3 col-md-6 mb-30">
                                     <h5 className="neutral-0 mb-10 text-18-semibold neutral-0">Services</h5>
                                     <ul className="menu-footer">
-                                        <li><Link href="#">IT Consultancy</Link></li>
-                                        <li><Link href="#">Data Security</Link></li>
-                                        <li><Link href="#">Business Reform</Link></li>
-                                        <li><Link href="#">Firewall Advance</Link></li>
-                                        <li> <Link href="#">Interactions</Link></li>
+                                        <li><Link href="#">Ai Automation</Link></li>
+                                        <li><Link href="#">Development</Link></li>
+                                        <li><Link href="#">Marketing</Link></li>
+                                        <li><Link href="#">Branding</Link></li>
                                         <li> <Link href="#">SEO</Link></li>
+                                        <li> <Link href="#">UI/UX</Link></li>
                                     </ul>
                                 </div>
                                 <div className="col-lg-3 col-md-6 mb-30">
                                     <h5 className="neutral-0 mb-10 text-18-semibold neutral-0">Resource</h5>
-                                    <ul className="menu-footer">
+                                    <ul className="menu-footer">s
                                         <li><Link href="#">Community</Link></li>
                                         <li><Link href="#">Our Blog</Link></li>
                                         <li><Link href="#">Forums</Link></li>

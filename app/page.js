@@ -7,9 +7,9 @@ import Process from "@/components/sections/home1/process"
 import Approach from "@/components/sections/home1/Approach"
 import Statbar from "@/components/sections/home1/statbar"
 import PaymentPlan from "@/components/sections/home1/paymentPlan"
-import Faq from "@/components/sections/home1/faq"
-import Testimonials from "@/components/sections/home1/testimonials"
-import Blogs from "@/components/sections/home1/blogs"
+// import Faq from "@/components/sections/home1/faq"
+// import Testimonials from "@/components/sections/home1/testimonials"
+// import Blogs from "@/components/sections/home1/blogs"
 import Last from "@/components/sections/home1/last"
 
 export default function Home() {
@@ -23,9 +23,9 @@ export default function Home() {
             <Approach />
             <Statbar />
             <PaymentPlan />
-            <Faq />
-            <Testimonials />
-            <Blogs />
+            {/* <Faq /> */}
+            {/* <Testimonials /> */}
+            {/* <Blogs /> */}
             <Last />
         </Layout>
     )

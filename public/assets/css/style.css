@@ -3111,6 +3111,11 @@ label {
   height: auto;
 }
 
+.footer-logo {
+  width: 150px;
+  height: auto;
+}
+
 .header.header-style-4 {
   padding-top: 0px;
 }
@@ -8629,6 +8634,41 @@ a.icon-socials:hover {
 .box-content-login .container {
   position: relative;
   z-index: 2;
+}
+
+.animated-strategy-button {
+    /* Ensures smooth transition for the transform property */
+    transition: transform 0.3s ease-in-out;
+    display: inline-flex; /* Helps align icon and text */
+    align-items: center;
+}
+.animated-strategy-button:hover {
+    /* On hover, scale the button up and move it slightly up */
+    transform: scale(1.05) translateY(-2px);
+}
+
+/* Style for the arrow icon inside the button */
+.animated-arrow-icon {
+    /* Ensures smooth transition for the icon's movement */
+    transition: transform 0.3s ease-in-out;
+    margin-left: 8px; /* Adds some space between text and icon */
+}
+.animated-strategy-button:hover .animated-arrow-icon {
+    /* On parent hover, move the icon up and to the right */
+    transform: translateX(2px) translateY(-2px);
+}
+
+/* Style for the top "AI analytics" button */
+  .animated-analytics-button {
+    display: inline-flex;
+    align-items: center;
+}
+.animated-analytics-icon {
+    transition: transform 0.3s ease-in-out;
+    margin-left: 8px;
+}
+.animated-analytics-button:hover .animated-analytics-icon {
+    transform: translateX(3px);
 }
 
 .list-logos-login {

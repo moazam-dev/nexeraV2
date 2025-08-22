@@ -7,6 +7,7 @@ import Breadcrumb from './Breadcrumb'
 import MobileMenu from './MobileMenu'
 import Footer1 from './Footer1'
 import Header1 from "./Header1"
+import Header2 from "./Header2"
 
 export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumbTitle, children, topBar, headerCls, logoWhite }) {
     const [scroll, setScroll] = useState(0)
@@ -38,6 +39,7 @@ export default function Layout({ headerStyle, footerStyle, headTitle, breadcrumb
 
             {!headerStyle && <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} topBar={topBar} headerCls={headerCls} />}
             {headerStyle == 1 ? <Header1 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} topBar={topBar} headerCls={headerCls} logoWhite={logoWhite} /> : null}
+            {headerStyle == 2 ? <Header2 scroll={scroll} isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} topBar={topBar} headerCls={headerCls} logoWhite={logoWhite} /> : null}
             <MobileMenu isMobileMenu={isMobileMenu} handleMobileMenu={handleMobileMenu} />
 
             <main className="main">

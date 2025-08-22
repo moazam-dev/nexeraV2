@@ -15,11 +15,10 @@ export default function Section2() {
                         <div className="row">
                             <div className="col-xl-3 col-lg-5">
                                 <div className="card-features-6 hover-up">
-                                    <div className="card-image"><img src="/assets/imgs/page/homepage4/web.png" alt="Nivia" /></div>
+                                    <div className="card-image"><img src="/assets/imgs/page/homepage4/laptop.png" alt="Nivia" /></div>
                                     <div className="card-info">
-                                        <h6>Collect Website Leads With Embedded</h6>
-                                        <p className="text-sm neutral-400">A startup is started by individual founders or
-                                            entrepreneurs to search for a repeatable</p><img className="mt-25" src="/assets/imgs/page/homepage4/img-web.png" alt="Nivia" />
+                                        <h6>Conversion-Focused Websites That Grows</h6>
+                                        <p className="text-sm neutral-400">High-performing websites built to capture leads, drive sales, and scale your business.</p><img className="mt-25" src="/assets/imgs/page/homepage4/img-web.png" alt="Nivia" />
                                     </div>
                                 </div>
                             </div>
@@ -28,17 +27,16 @@ export default function Section2() {
                                     <div className="card-image"><img src="/assets/imgs/page/homepage4/global.png" alt="Nivia" />
                                     </div>
                                     <div className="card-info">
-                                        <h6>World best web design<br className="d-none d-md-block" />service provider</h6>
-                                        <p className="text-sm neutral-400">We embrace holistic development and support for<br className="d-none d-md-block" />employees with the aim of being a first-choice<br className="d-none d-md-block" />employer within our sectors.</p>
+                                        <h6>Building Brands that<br className="d-none d-md-block" />truly Converts</h6>
+                                        <p className="text-sm neutral-400">From logos to full identity kits, we create<br className="d-none d-md-block" /> brands that stand out and connect<br className="d-none d-md-block" /> and turn recognition into real conversions. </p>
                                     </div>
                                 </div>
                                 <div className="card-features-6 card-arrow-2 hover-up">
                                     <div className="card-image"><img src="/assets/imgs/page/homepage4/laptop.png" alt="Nivia" />
                                     </div>
                                     <div className="card-info">
-                                        <h6>UI/UX Analysis</h6>
-                                        <p className="text-sm neutral-400">Our design services starts and ends best in class
-                                            experience.</p>
+                                        <h6>Growth Strategy Research</h6>
+                                        <p className="text-sm neutral-400">Deep insights and tailored strategies designed to maximize your ROI.</p>
                                     </div>
                                 </div>
                             </div>
@@ -50,9 +48,8 @@ export default function Section2() {
                                             <div className="card-info">
                                                 <div className="card-info-inner">
                                                     <div className="card-info-left">
-                                                        <h6>Strategy  Research.</h6>
-                                                        <p className="text-sm neutral-400">Build an online store that rank
-                                                            higher  sell more and integrates easily.</p>
+                                                        <h6>AI-Powered Automation</h6>
+                                                        <p className="text-sm neutral-400">Smart bots, analytics, and automation tools that save time and multiply results.</p>
                                                     </div>
                                                     <div className="card-info-right"><Link className="btn btn-learmore-2 neutral-0" href="#"><span>
                                                         <svg width={38} height={38} viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -75,9 +72,8 @@ export default function Section2() {
                                         <div className="card-features-6 card-features-300 hover-up">
                                             <div className="card-image"><img src="/assets/imgs/page/homepage4/search.png" alt="Nivia" /></div>
                                             <div className="card-info">
-                                                <h6>Search Optimization</h6>
-                                                <p className="text-sm neutral-400">Through a unique combination of engineering,
-                                                    construction and design disciplines and expertise.</p>
+                                                <h6>Performance Marketing</h6>
+                                                <p className="text-sm neutral-400">Targeted ad campaigns with guaranteed growth if it doesn’t work, we work for free.</p>
                                             </div>
                                         </div>
                                     </div>
@@ -85,9 +81,8 @@ export default function Section2() {
                                         <div className="card-features-6 card-features-300 hover-up">
                                             <div className="card-image"><img src="/assets/imgs/page/homepage4/cloud.png" alt="Nivia" /></div>
                                             <div className="card-info">
-                                                <h6>Cloud Computing</h6>
-                                                <p className="text-sm neutral-400">Our design services starts and ends best in
-                                                    class experience.</p>
+                                                <h6>UI/UX</h6>
+                                                <p className="text-sm neutral-400">Designs crafted to deliver seamless user journeys and memorable brand experiences.</p>
                                             </div>
                                         </div>
                                     </div>
